@@ -1,0 +1,19 @@
+*   ac7049b (HEAD -> main, origin/main, origin/HEAD) Resolver conflicto de contacto
+|\  
+| * ee05da3 Update contacto.html
+* | eb72cef cambiado contacto en vscode
+|/  
+*   4730e2c Resolver el conflicto del eslogan
+|\  
+| * b129ad6 Cambiar eslogan en rama eslogan
+* | 8e1c8c4 Cambiar eslogan en main
+|/  
+* 2d05545 (tag: v1.0) Actualizar el pie de página. Closes #2
+*   e0a0939 Merge pull request #1 from cristianbarbadonana/novedades
+|\  
+| * 82a42c9 (novedades) Añadir la proxima ruta
+|/  
+* 7663c76 Ignorar los temporales
+* a53ec7d Añadir a la web del club 6210
+* 5c87fb0 Update README.md
+* b593c42 Initial commit
